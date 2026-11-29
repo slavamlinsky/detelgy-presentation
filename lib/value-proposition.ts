@@ -1,6 +1,7 @@
 import 'server-only';
 import english from '@/content/value-proposition/en.json';
 import russian from '@/content/value-proposition/ru.json';
+import ukrainian from '@/content/value-proposition/uk.json';
 import { getDeck } from './decks';
 import type { Deck, Locale } from './presentation';
 
@@ -13,8 +14,8 @@ const draftLabels = {
     slideFallback: 'Las diapositivas se muestran en ruso mientras se prepara la traducción.',
   },
   uk: {
-    title: 'Ціннісна пропозиція',
-    slideFallback: 'Слайди відображаються російською, поки готується переклад.',
+    title: ukrainian.title,
+    slideFallback: 'Цей слайд поки відображається російською — переклад ще готується.',
   },
 };
 
@@ -25,8 +26,15 @@ export function getValueProposition(locale: string): Deck | undefined {
   const translation = content[locale as Locale];
   const source = translation ?? russian;
   const draft = translation ? undefined : draftLabels[locale as keyof typeof draftLabels];
-  const slides = source.slides.map(slide => ({ ...slide, footer: slide.footer ?? '', eyebrow: '', note: '', sources: [] }));
-  const fallbackSlideIds = translation ? [] : slides.map(slide => slide.id);
+  const fallbackSlideIds: string[] = [];
+  const slides = source.slides.map(sourceSlide => {
+    const localizedSlide = locale === 'uk' && !translation
+      ? ukrainian.slides.find(slide => slide.id === sourceSlide.id)
+      : undefined;
+    if (draft && !localizedSlide) fallbackSlideIds.push(sourceSlide.id);
+    const slide = localizedSlide ?? sourceSlide;
+    return { ...slide, footer: slide.footer ?? '', eyebrow: '', note: '', sources: [] };
+  });
 
   return {
     route: 'value-proposition',

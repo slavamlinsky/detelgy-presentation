@@ -97,7 +97,7 @@
   border-radius: 50px;
   background: #e7f1ff;
   color: #286fc5;
-  font-weight: 760;
+  font-weight: 600;
   font-size: 15px;
 }
 
@@ -231,7 +231,7 @@
 
 .canvas :global(.side .outcome) {
   margin-top: auto;
-  font-weight: 800;
+  font-weight: 700;
   font-size: 20px;
   color: #2872da;
   border-top: 1px solid #dfe9f4;
@@ -314,7 +314,7 @@
   background: #e9f3fe;
   padding: 20px 28px;
   font-size: 21px;
-  font-weight: 830;
+  font-weight: 700;
   color: #235b98;
   text-align: center;
 }
@@ -353,7 +353,7 @@
 .canvas :global(.feature .index) {
   font-size: 15px;
   color: #6bc2fa;
-  font-weight: 850;
+  font-weight: 700;
   letter-spacing: 2px;
 }
 
@@ -394,7 +394,7 @@
 
 .canvas :global(.step .step-num) {
   font-size: 65px;
-  font-weight: 870;
+  font-weight: 700;
   letter-spacing: -4px;
   color: #c7dff9;
 }
@@ -417,7 +417,7 @@
   gap: 12px;
   align-items: center;
   font-size: 23px;
-  font-weight: 800;
+  font-weight: 700;
   color: #235993;
 }
 
@@ -482,7 +482,7 @@
   padding: 16px 4px 23px;
   margin-bottom: 13px;
   font-size: 21px;
-  font-weight: 750;
+  font-weight: 600;
   line-height: 1.35;
 }
 
@@ -545,7 +545,7 @@
 }
 
 .canvas :global(.path-note) {
-  font-weight: 790;
+  font-weight: 700;
   font-size: 22px;
   color: #1978ca;
   margin-top: 31px;
@@ -665,7 +665,7 @@
   margin-top: 19px;
   font-size: 19px;
   color: #89dbe2;
-  font-weight: 740;
+  font-weight: 700;
 }
 
 .canvas :global(.request-chip) {
