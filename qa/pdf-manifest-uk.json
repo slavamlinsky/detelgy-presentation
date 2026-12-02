@@ -4,9 +4,9 @@
   "path": "public/downloads/detelgy-vision-uk.pdf",
   "lastUpdated": "2026-11-17",
   "release": 1,
-  "createdAt": "2026-12-02T18:28:19.336Z",
-  "sourceHash": "8d99988eef3f49844902456b18b8180246fd000838ee19e98ad58b07e280c51f",
-  "pdfHash": "d417b4df0a063485a2afe88e57f91c818b151c792a566c081c612f8bc1e833bf",
+  "createdAt": "2026-12-02T20:51:18.312Z",
+  "sourceHash": "4427b3988e9e78a522c4c673f327be3d66889994b5b0b07b7aa223e215f7f4dc",
+  "pdfHash": "41f7771686e9fead280c9ac2b2a8d6b5902bd22383bda009af27820bbfe1bab9",
   "inputs": [
     "app/(entry)/layout.tsx",
     "app/(entry)/page.tsx",
