@@ -1,0 +1,205 @@
+{
+  "title": "Propuesta de valor",
+  "slides": [
+    {
+      "id": "vp-01",
+      "chapter": "Para profesionales y clientes",
+      "title": "Tu experiencia.\nNuevas oportunidades.\nTu elección.\nMás confianza.",
+      "accent": "Nuevas oportunidades.",
+      "lead": "Detelgy conecta a profesionales del polígrafo con quienes necesitan sus servicios. Ayudamos a los profesionales a hacer crecer su actividad y a los clientes a encontrar al especialista adecuado.",
+      "items": [
+        { "title": "Para profesionales del polígrafo" },
+        { "title": "Para RR. HH. y empresas" },
+        { "title": "Para clientes particulares" }
+      ],
+      "footer": ""
+    },
+    {
+      "id": "vp-02",
+      "chapter": "Dos partes, una plataforma",
+      "title": "Dos partes.\nUna plataforma.",
+      "accent": "Una plataforma.",
+      "lead": "Profesionales y clientes tienen objetivos distintos. Ambos necesitan confianza.",
+      "items": [
+        {
+          "title": "¿Cómo hacer crecer mi actividad?",
+          "body": "Ganar visibilidad, reforzar mi reputación, compartir conocimientos y experiencia con colegas y encontrar nuevos clientes.",
+          "label": "Poligrafista",
+          "outcome": "Resultado → Crecimiento profesional"
+        },
+        {
+          "title": "¿En quién puedo confiar?",
+          "body": "Encontrar un especialista en la zona, comprobar su cualificación, enviar una solicitud y coordinar la prueba.",
+          "label": "Cliente",
+          "outcome": "Resultado → Una elección informada"
+        }
+      ],
+      "footer": ""
+    },
+    {
+      "id": "vp-03",
+      "chapter": "El problema que resolvemos",
+      "title": "Hay buenos poligrafistas.\nLo difícil es encontrarse.",
+      "accent": "Lo difícil es encontrarse.",
+      "lead": "El sector aún depende en gran medida de los contactos personales y de herramientas dispersas.",
+      "items": [
+        {
+          "title": "Para poligrafistas",
+          "steps": [
+            "A los clientes les cuesta conocer mi experiencia",
+            "Mi reputación se reparte entre varios canales",
+            "Tengo pocos contactos fuera de mi círculo"
+          ]
+        },
+        {
+          "title": "Para clientes",
+          "steps": [
+            "Me cuesta comparar a los especialistas",
+            "No sé qué criterios seguir para elegir",
+            "Buscar y coordinar la prueba me lleva tiempo"
+          ]
+        }
+      ],
+      "footer": "Detelgy ayuda a cada cliente a encontrar al especialista adecuado para su caso."
+    },
+    {
+      "id": "vp-04",
+      "chapter": "Valor para poligrafistas",
+      "title": "Haz que tu experiencia\ntrabaje a tu favor.",
+      "accent": "trabaje a tu favor.",
+      "lead": "Tu perfil muestra a los clientes lo que sabes hacer.\nDetelgy te ayuda a encontrar nuevos encargos y a crecer junto a tus colegas.",
+      "items": [
+        {
+          "title": "Gana visibilidad",
+          "body": "Reúne tu cualificación, experiencia y reseñas en un solo lugar.",
+          "label": "01 · VISIBILIDAD"
+        },
+        {
+          "title": "Crece con tus colegas",
+          "body": "Comparte conocimientos, habla de tu trabajo y encuentra con quién colaborar.",
+          "label": "02 · COMUNIDAD"
+        },
+        {
+          "title": "Encuentra clientes",
+          "body": "Recibe solicitudes acordes con tu experiencia y haz crecer tu actividad.",
+          "label": "03 · OPORTUNIDADES"
+        }
+      ],
+      "footer": "Visibilidad → Confianza → Nuevas oportunidades"
+    },
+    {
+      "id": "vp-05",
+      "chapter": "Valor para RR. HH. y empresas",
+      "title": "Encuentra un poligrafista.\nSimplifica el proceso.",
+      "accent": "Simplifica el proceso.",
+      "lead": "Cuando tu equipo necesita una prueba, hace falta un profesional cualificado\ny un proceso claro de principio a fin.",
+      "items": [
+        {
+          "title": "Elige",
+          "body": "Busca poligrafistas por ubicación, experiencia y modalidad de trabajo.",
+          "label": "01"
+        },
+        {
+          "title": "Acuerda los detalles",
+          "body": "Explica qué necesitas y acuerda las condiciones, la fecha y quién participará.",
+          "label": "02"
+        },
+        {
+          "title": "Coordina",
+          "body": "Previsto: gestionar la solicitud en un solo lugar.",
+          "label": "03"
+        }
+      ],
+      "footer": "Menos gestiones manuales. Más claridad y control."
+    },
+    {
+      "id": "vp-06",
+      "chapter": "Valor para clientes particulares",
+      "title": "¿Necesitas un poligrafista?\nEmpieza por aquí.",
+      "accent": "Empieza por aquí.",
+      "lead": "Cuéntanos qué necesitas y encuentra a un especialista que pueda ayudarte.",
+      "items": [
+        { "title": "Encuentra poligrafistas en tu zona" },
+        { "title": "Consulta sus perfiles y cualificaciones" },
+        { "title": "Envía una solicitud a un especialista" }
+      ],
+      "footer": "",
+      "prompt": "«Necesito un poligrafista.\n¿Por dónde empiezo?»",
+      "microcopy": "Cuéntanos qué necesitas"
+    },
+    {
+      "id": "vp-07",
+      "chapter": "Cómo crea valor Detelgy",
+      "title": "De encontrar un poligrafista\na compartir tu experiencia.",
+      "accent": "a compartir tu experiencia.",
+      "lead": "Cada paso facilita el siguiente, desde encontrar a un profesional cualificado hasta ayudar a otros clientes a elegir.",
+      "items": [
+        {
+          "title": "Encuentra al especialista adecuado",
+          "body": "Busca perfiles por ubicación y compara cualificaciones y reseñas.",
+          "label": "1"
+        },
+        {
+          "title": "Acuerda los detalles",
+          "body": "Envía una solicitud, explica qué necesitas y acuerda las condiciones en una misma conversación.",
+          "label": "2"
+        },
+        {
+          "title": "Comparte tu opinión",
+          "body": "Cuenta cómo fue el servicio y sugiere mejoras para la plataforma.",
+          "label": "3"
+        }
+      ],
+      "footer": "La experiencia del especialista y las reseñas ayudan a otros clientes a elegir con criterio."
+    },
+    {
+      "id": "vp-08",
+      "chapter": "Qué distingue a Detelgy",
+      "title": "Un directorio y una comunidad\nen torno al trabajo diario.",
+      "accent": "en torno al trabajo diario.",
+      "lead": "La mayoría de las herramientas resuelven solo una parte del proceso.\nDetelgy conecta el crecimiento profesional con la búsqueda y la solicitud de servicios.",
+      "items": [
+        {
+          "title": "Redes sociales",
+          "body": "Facilitan la conversación. Contratar requiere más pasos."
+        },
+        {
+          "title": "Directorios",
+          "body": "Facilitan la búsqueda, con pocas opciones para que los poligrafistas crezcan."
+        },
+        {
+          "title": "Recomendaciones",
+          "body": "Se basan en la confianza dentro de un círculo reducido."
+        },
+        {
+          "title": "Apps de mensajería",
+          "body": "Facilitan el contacto, aunque los detalles pueden quedar dispersos."
+        }
+      ],
+      "prompt": "Detelgy reúne estas herramientas en una sola plataforma.",
+      "stages": [
+        "Perfiles y reputación",
+        "Comunidad e intercambio de conocimientos",
+        "Búsqueda y solicitudes de servicios"
+      ]
+    },
+    {
+      "id": "vp-09",
+      "chapter": "La promesa de Detelgy",
+      "title": "Para poligrafistas.\nNuevas oportunidades.\nPara clientes.\nElegir con confianza.",
+      "accent": "Nuevas oportunidades.",
+      "lead": "Antes de contratar, los clientes pueden consultar perfiles, leer reseñas\ny hablar con un poligrafista sobre lo que necesitan.",
+      "items": [
+        {
+          "title": "Para poligrafistas",
+          "body": "Reputación · Comunidad · Clientes"
+        },
+        {
+          "title": "Para clientes",
+          "body": "Opciones · Pasos claros · Comodidad"
+        }
+      ],
+      "footer": "Conectamos experiencia y confianza."
+    }
+  ]
+}

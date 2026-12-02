@@ -1,6 +1,7 @@
 import 'server-only';
 import english from '@/content/value-proposition/en.json';
 import russian from '@/content/value-proposition/ru.json';
+import spanish from '@/content/value-proposition/es.json';
 import ukrainian from '@/content/value-proposition/uk.json';
 import { getDeck } from './decks';
 import type { Deck, Locale } from './presentation';
@@ -8,10 +9,15 @@ import type { Deck, Locale } from './presentation';
 const fallbackLocale = 'ru';
 const content: Partial<Record<Locale, typeof russian>> = { en: english, ru: russian };
 
+const draftContent: Partial<Record<Locale, Pick<typeof russian, 'title' | 'slides'>>> = {
+  es: spanish,
+  uk: ukrainian,
+};
+
 const draftLabels = {
   es: {
-    title: 'Propuesta de valor',
-    slideFallback: 'Las diapositivas se muestran en ruso mientras se prepara la traducción.',
+    title: spanish.title,
+    slideFallback: 'Esta diapositiva se muestra en ruso mientras se prepara su traducción.',
   },
   uk: {
     title: ukrainian.title,
@@ -28,8 +34,8 @@ export function getValueProposition(locale: string): Deck | undefined {
   const draft = translation ? undefined : draftLabels[locale as keyof typeof draftLabels];
   const fallbackSlideIds: string[] = [];
   const slides = source.slides.map(sourceSlide => {
-    const localizedSlide = locale === 'uk' && !translation
-      ? ukrainian.slides.find(slide => slide.id === sourceSlide.id)
+    const localizedSlide = draft
+      ? draftContent[locale as Locale]?.slides.find(slide => slide.id === sourceSlide.id)
       : undefined;
     if (draft && !localizedSlide) fallbackSlideIds.push(sourceSlide.id);
     const slide = localizedSlide ?? sourceSlide;
