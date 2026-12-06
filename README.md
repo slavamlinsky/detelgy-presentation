@@ -124,7 +124,7 @@ npm start
 
 For Release 2, create a **separate Vercel project**, choose Next.js, use `npm ci` and `npm run build`, and include the verified `public/downloads` artifacts. No environment secrets, database or application backend are needed. Enable preview deployments first. Public deployment and DNS changes were not performed for Release 1.
 
-After audience/content/translation review, add `promo.detelgy.com` in Vercel and use the exact DNS target it provides. Do not change the main Detelgy application's project or domain. Default metadata is `noindex`; this is not authentication. Use platform protection for confidential versions.
+Use `vision.detelgy.com` as the presentation hostname and use the exact DNS target Vercel provides. Do not change the main Detelgy application's project or domain. Default metadata is `noindex`; this is not authentication. Use platform protection for confidential versions.
 
 ## Design and accuracy
 

@@ -4,9 +4,9 @@
   "path": "public/downloads/detelgy-vision-en.pdf",
   "lastUpdated": "2026-11-17",
   "release": 1,
-  "createdAt": "2026-12-06T18:33:04.699Z",
-  "sourceHash": "154698cb4cddf1e4f3be8cf59d0ce624c326756bd2509a7ce546b631499865bd",
-  "pdfHash": "683a532f4eeac248c370231ae7b9ac3fe9d3e03a3bf25085a9141d4cdc349557",
+  "createdAt": "2026-12-06T19:47:29.378Z",
+  "sourceHash": "0e08fd9f2d67e1d3ff164dae7ee5c0025c320f6598e751b8717abd9d1ac2e9c7",
+  "pdfHash": "61ecd8427e8a55b4ddeed9589443a471f0ba1324d3a3858d06f94f36871be13c",
   "inputs": [
     "app/(entry)/layout.tsx",
     "app/(entry)/page.tsx",
