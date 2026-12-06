@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 
-export const metadataBase = new URL(process.env.NEXT_PUBLIC_SITE_URL || 'https://promo.detelgy.com');
+export const metadataBase = new URL(process.env.NEXT_PUBLIC_SITE_URL || 'https://vision.detelgy.com');
 
 export function sharingMetadata({ title, description, locale, route }: {
   title: string;
